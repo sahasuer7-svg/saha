@@ -1,0 +1,308 @@
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mira Coffee - Özenle hazırlanan kahveler, eşsiz tatlılar ve sıcak bir atmosfer.">
+    <title>Mira Coffee | Kahvenin En Güzel Hali</title>
+    <link rel="stylesheet" href="style.css">
+<!-- WHATSAPP SİPARİŞ BUTONU -->
+<a href="https://wa.me/905550000000?text=Merhaba%20Mira%20Coffee%2C%20sipari%C5%9F%20vermek%20istiyorum."
+   class="whatsapp-button"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="WhatsApp üzerinden sipariş ver">
+
+    <span>☏</span>
+    <span>Sipariş Ver</span>
+
+</a></head>
+
+<body>
+
+    <header>
+        <a href="#anasayfa" class="logo">MİRA <span>COFFEE ☕</span></a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Menüyü aç" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav id="navMenu">
+            <a href="#anasayfa">Ana Sayfa</a>
+            <a href="#hakkimizda">Hakkımızda</a>
+            <a href="#menu">Menümüz</a>
+            <a href="#galeri">Galeri</a>
+            <a href="#yorumlar">Yorumlar</a>
+            <a href="#rezervasyon">Rezervasyon</a>
+            <a href="#iletisim">İletişim</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="anasayfa">
+            <div class="hero-content">
+                <span class="hero-label">MİRA COFFEE'YE HOŞ GELDİNİZ</span>
+                <h1>Bir Kahveden<br>Daha Fazlası.</h1>
+                <p>Hayatın küçük molalarında büyük mutluluklar. En güzel kahveler ve sıcacık bir ortam sizi bekliyor.</p>
+                <a href="#menu" class="btn">Menümüzü Keşfet</a>
+            </div>
+
+            <div class="hero-note">
+                <span>☕</span>
+                <p>Her fincanda mutluluk</p>
+            </div>
+        </section>
+
+        <section class="about section" id="hakkimizda">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900" alt="Özenle hazırlanan kahve">
+            </div>
+
+            <div class="about-content">
+                <span class="small-title">BİZİ TANIYIN</span>
+                <h2>Kahve Tutkusu,<br>Sıcak Bir Atmosfer.</h2>
+                <p>Mira Coffee, kahve severlerin kendilerini evinde hissedeceği özel bir buluşma noktasıdır. Özenle hazırlanan kahvelerimiz, taze tatlılarımız ve samimi ortamımızla her anınıza mutluluk katıyoruz.</p>
+                <a href="#iletisim" class="btn">Bizi Ziyaret Edin</a>
+            </div>
+        </section>
+
+        <section class="menu section" id="menu">
+            <div class="section-heading">
+                <span class="small-title">LEZZETLERİMİZ</span>
+                <h2>Menümüzü Keşfedin</h2>
+                <p>Her damak zevkine uygun özel lezzetler.</p>
+            </div>
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Tümü</button>
+                <button class="filter-btn" data-filter="coffee">Kahveler</button>
+                <button class="filter-btn" data-filter="dessert">Tatlılar</button>
+            </div>
+
+            <div class="menu-container">
+                <div class="menu-card" data-category="coffee">
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500" alt="Latte">
+                    <div class="card-content">
+                        <span class="category">KAHVE</span>
+                        <h3>Latte</h3>
+                        <p>Yumuşak içimli, bol sütlü kahve.</p>
+                        <span class="price">120 TL</span>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="coffee">
+                    <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=500" alt="Cappuccino">
+                    <div class="card-content">
+                        <span class="category">KAHVE</span>
+                        <h3>Cappuccino</h3>
+                        <p>Köpüklü ve eşsiz kahve keyfi.</p>
+                        <span class="price">130 TL</span>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="coffee">
+                    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=500" alt="Espresso">
+                    <div class="card-content">
+                        <span class="category">KAHVE</span>
+                        <h3>Espresso</h3>
+                        <p>Yoğun aromalı klasik kahve.</p>
+                        <span class="price">90 TL</span>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="coffee">
+                    <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=500" alt="Mocha">
+                    <div class="card-content">
+                        <span class="category">KAHVE</span>
+                        <h3>Mocha</h3>
+                        <p>Çikolata ve kahvenin buluşması.</p>
+                        <span class="price">140 TL</span>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="dessert">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500" alt="Çikolatalı pasta">
+                    <div class="card-content">
+                        <span class="category">TATLI</span>
+                        <h3>Çikolatalı Pasta</h3>
+                        <p>Bol çikolatalı enfes lezzet.</p>
+                        <span class="price">150 TL</span>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="dessert">
+                    <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=500" alt="Magnolia">
+                    <div class="card-content">
+                        <span class="category">TATLI</span>
+                        <h3>Magnolia</h3>
+                        <p>Hafif ve lezzetli sütlü tatlı.</p>
+                        <span class="price">130 TL</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="campaign">
+            <div class="campaign-content">
+                <span>ÖZEL KAHVE MOLASI</span>
+                <h2>Mutluluğa Bir<br>Fincan Ara Verin.</h2>
+                <p>Sevdiğiniz kahvenin yanında en sevdiğiniz tatlıyı keşfedin.</p>
+                <a href="#menu" class="btn">Lezzetleri Gör</a>
+            </div>
+        </section>
+
+        <section class="gallery section" id="galeri">
+            <div class="section-heading">
+                <span class="small-title">BİZDEN KARELER</span>
+                <h2>Mira Coffee Atmosferi</h2>
+                <p>Her köşesinde ayrı bir keyif.</p>
+            </div>
+
+            <div class="gallery-container">
+                <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=700" alt="Kahve hazırlama">
+                <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=700" alt="Kafe iç mekanı">
+                <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=700" alt="Kahve sunumu">
+            </div>
+        </section>
+
+        <section class="reviews section" id="yorumlar">
+            <div class="section-heading">
+                <span class="small-title">MUTLU MİSAFİRLERİMİZ</span>
+                <h2>Müşterilerimiz Ne Diyor?</h2>
+            </div>
+
+            <div class="review-container">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Kahveleri harika, ortamı çok huzurlu. Tekrar geleceğim!"</p>
+                    <h3>Ayşe Y.</h3>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Arkadaşlarımla vakit geçirmek için favori mekanım."</p>
+                    <h3>Mehmet K.</h3>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Tatlıları ve kahveleri kesinlikle denenmeli."</p>
+                    <h3>Elif D.</h3>
+                </div>
+            </div>
+        </section>
+
+        <section class="reservation section" id="rezervasyon">
+            <div class="section-heading">
+                <span class="small-title">BİZİMLE BULUŞUN</span>
+                <h2>Masa Rezervasyonu</h2>
+                <p>Güzel bir kahve molası için yerinizi ayırtın.</p>
+            </div>
+
+            <form id="reservationForm" class="reservation-form">
+                <div class="form-group">
+                    <label for="name">Adınız Soyadınız</label>
+                    <input type="text" id="name" placeholder="Adınızı giriniz" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Telefon Numaranız</label>
+                    <input type="tel" id="phone" placeholder="05XX XXX XX XX" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Rezervasyon Tarihi</label>
+                    <input type="date" id="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="time">Rezervasyon Saati</label>
+                    <select id="time" required>
+                        <option value="">Saat seçiniz</option>
+                        <option>09:00</option>
+                        <option>10:00</option>
+                        <option>11:00</option>
+                        <option>12:00</option>
+                        <option>13:00</option>
+                        <option>14:00</option>
+                        <option>15:00</option>
+                        <option>16:00</option>
+                        <option>17:00</option>
+                        <option>18:00</option>
+                        <option>19:00</option>
+                        <option>20:00</option>
+                        <option>21:00</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="people">Kişi Sayısı</label>
+                    <select id="people" required>
+                        <option value="">Kişi sayısı seçiniz</option>
+                        <option value="1">1 Kişi</option>
+                        <option value="2">2 Kişi</option>
+                        <option value="3">3 Kişi</option>
+                        <option value="4">4 Kişi</option>
+                        <option value="5">5 Kişi</option>
+                        <option value="6">6 Kişi</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn submit-btn">Rezervasyon Oluştur</button>
+                <p id="formMessage" class="form-message" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <section class="hours section">
+            <span class="small-title">SİZİ BEKLİYORUZ</span>
+            <h2>Çalışma Saatlerimiz</h2>
+
+            <div class="hours-list">
+                <p><span>Pazartesi - Cuma</span><strong>09.00 - 22.00</strong></p>
+                <p><span>Cumartesi</span><strong>10.00 - 23.00</strong></p>
+                <p><span>Pazar</span><strong>10.00 - 23.00</strong></p>
+            </div>
+        </section>
+
+        <section class="contact section" id="iletisim">
+            <span class="small-title">BİZE ULAŞIN</span>
+            <h2>Sizi Bekliyoruz!</h2>
+
+            <div class="contact-container">
+                <div class="contact-item">
+                    <span>📍</span>
+                    <h3>Adresimiz</h3>
+                    <p>Erzurum, Türkiye</p>
+                </div>
+
+                <div class="contact-item">
+                    <span>📞</span>
+                    <h3>Telefon</h3>
+                    <p>05375958218</p>
+                </div>
+
+                <div class="contact-item">
+                    <span>📷</span>
+                    <h3>Instagram</h3>
+                    <p>@miracoffee</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a href="#anasayfa" class="footer-logo">MİRA COFFEE ☕</a>
+        <p>Kahveyle güzelleşen anlar...</p>
+        <p class="copyright">© 2026 Mira Coffee | Tüm Hakları Saklıdır.</p>
+    </footer>
+
+    <button id="topButton" class="top-button" aria-label="Yukarı çık">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
